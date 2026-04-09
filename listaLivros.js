@@ -1,15 +1,15 @@
 const precosLivros = [
     {
      titulo: "Era vez um coração partido",
-     preco: 20
+     preco: 80
     },
     {
      titulo: "Balada do Felizes para Nunca",
-     preco: 45
+     preco: 68
     }, 
     {
       titulo: "A Maldição do Verdadeiro Amor",
-      preco: 50
+      preco: 57
      }, 
     {
       titulo: "O Ladrão de Raios",
@@ -21,15 +21,15 @@ const precosLivros = [
     },
     {
       titulo: "A Maldição do Titã",
-      preco: 30
+      preco: 25
     },
     {
       titulo:"A Batalha do Labirinto",
-      preco: 45
+      preco: 20
     },
     {
       titulo: "O Último Olimpiano",
-      preco: 35
+      preco: 15
     }
   ];
   module.exports = precosLivros;
